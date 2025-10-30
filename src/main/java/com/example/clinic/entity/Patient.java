@@ -1,0 +1,4 @@
+package com.example.clinic.entity;
+
+public class Patient {
+}
