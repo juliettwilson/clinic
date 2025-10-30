@@ -1,4 +1,10 @@
 package com.example.clinic.dto;
 
-public class ВщсещкВЕЩ {
+import lombok.Data;
+
+@Data
+public class DoctorDTO {
+    private Long id;
+    private String name;
+    private String specialnost;
 }
